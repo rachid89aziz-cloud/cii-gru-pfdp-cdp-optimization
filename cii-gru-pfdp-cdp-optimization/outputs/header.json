@@ -1,0 +1,21 @@
+{
+  "MASTER_SEED": 42,
+  "TRAIN_SEED": 191664963,
+  "TEST_SEED": 1662057957,
+  "importance_factor_used": 1.15,
+  "scenario_params": {
+    "T": 20,
+    "S0": 1.0,
+    "Z0": 0.04,
+    "sigma_S": 0.03,
+    "sigma_Z": 0.01
+  },
+  "X0_randomization": {
+    "enabled": true,
+    "dist": "loguniform",
+    "X0_min": 50000.0,
+    "X0_max": 800000.0,
+    "X0_TRAIN_SEED": 1405681631,
+    "X0_TEST_SEED": 942484272
+  }
+}

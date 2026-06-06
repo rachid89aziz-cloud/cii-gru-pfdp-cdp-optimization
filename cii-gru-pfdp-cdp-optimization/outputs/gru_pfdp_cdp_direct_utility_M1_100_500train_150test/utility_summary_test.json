@@ -1,0 +1,18 @@
+{
+  "mean_model_utility": 10124.648726961057,
+  "mean_gold_utility": 11132.396822236202,
+  "mean_practical_utility": 10188.820784183687,
+  "mean_gold_minus_model_gap": 1007.748095275145,
+  "median_gold_minus_model_gap": 949.4315497351499,
+  "max_gold_minus_model_gap": 2304.9733806299246,
+  "mean_practical_minus_model_gap": 64.17205722262938,
+  "median_practical_minus_model_gap": -78.17455264282762,
+  "max_practical_minus_model_gap": 1783.2225539417595,
+  "mean_model_to_gold_ratio": 0.9043064832353243,
+  "median_model_to_gold_ratio": 0.9220062762226278,
+  "mean_model_to_practical_ratio": 0.9838390877301091,
+  "median_model_to_practical_ratio": 1.007142057403534,
+  "pct_model_le_gold": 1.0,
+  "pct_model_le_practical": 0.46,
+  "num_scenarios": 150
+}
